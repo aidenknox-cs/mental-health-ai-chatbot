@@ -431,7 +431,7 @@ Do not claim to be a human, therapist, or emergency responder.
         
 
         
-    
+    print(parsed_Response["reply"])
     messages.append({
         "role": "user",
         "content": user_Input
