@@ -253,7 +253,6 @@ response_Format = {
 
 while True:
     user_Input= input("You: ").lower()
-    print("DEBUG CURRENT SAFETY STATE:", alert_Detected)
     
     
     alert_Message= any(phrase in user_Input for phrase in [
@@ -474,7 +473,7 @@ Do not claim to be a human, therapist, or emergency responder.
             print("MentalAI couldn't generate a vaild response. Please Try again.")
             continue
     
-    print(parsed_Response["reply"])
+    
     messages.append({
         "role": "assistant",
         "content": parsed_Response["reply"]
