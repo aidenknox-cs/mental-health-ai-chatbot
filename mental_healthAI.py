@@ -484,7 +484,6 @@ Do not claim to be a human, therapist, or emergency responder.
     if alert_Detected:
         status = "continue"
     
-    print("DEBUG STATUS:", status)
 
     
     if status == "end" and wait_for_ResAnswer:
